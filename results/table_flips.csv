@@ -1,0 +1,19 @@
+,,,seen_r100,unseen_r50,unseen_r100
+uci_test,tfidf,standard,16.2 ± 0.0,12.3 ± 0.0,15.9 ± 0.0
+uci_test,tfidf,augmented,11.0 ± 0.0,13.2 ± 0.0,15.8 ± 0.0
+uci_test,tfidf,normalized,1.5 ± 0.0,11.9 ± 0.0,15.2 ± 0.0
+uci_test,mbert,standard,18.2 ± 0.7,13.6 ± 0.5,17.7 ± 0.8
+uci_test,mbert,augmented,14.5 ± 1.8,13.1 ± 0.5,16.5 ± 1.2
+uci_test,mbert,normalized,4.6 ± 0.3,12.2 ± 2.0,15.4 ± 1.5
+uci_test,xlmr,standard,17.1 ± 0.6,12.9 ± 0.6,16.9 ± 0.7
+uci_test,xlmr,augmented,15.4 ± 0.3,12.6 ± 0.8,15.7 ± 0.8
+uci_test,xlmr,normalized,3.4 ± 0.2,12.1 ± 0.4,15.9 ± 0.6
+rusa_target,tfidf,standard,19.5 ± 0.0,13.0 ± 0.0,17.0 ± 0.0
+rusa_target,tfidf,augmented,12.5 ± 0.0,13.1 ± 0.0,18.2 ± 0.0
+rusa_target,tfidf,normalized,1.4 ± 0.0,12.9 ± 0.0,17.4 ± 0.0
+rusa_target,mbert,standard,18.9 ± 0.8,13.7 ± 1.3,17.6 ± 1.2
+rusa_target,mbert,augmented,14.8 ± 1.2,13.0 ± 1.4,16.4 ± 1.4
+rusa_target,mbert,normalized,3.2 ± 0.1,11.9 ± 0.8,15.3 ± 1.1
+rusa_target,xlmr,standard,17.0 ± 0.6,12.2 ± 0.3,16.0 ± 0.4
+rusa_target,xlmr,augmented,14.4 ± 0.4,11.6 ± 0.4,15.5 ± 0.3
+rusa_target,xlmr,normalized,2.4 ± 0.3,10.8 ± 0.7,14.6 ± 0.8

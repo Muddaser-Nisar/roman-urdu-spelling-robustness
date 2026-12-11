@@ -1,0 +1,6 @@
+,f1_negative,f1_negative,f1_neutral,f1_neutral,f1_positive,f1_positive
+test,rusa_target,uci_test,rusa_target,uci_test,rusa_target,uci_test
+model,,,,,,
+mbert,54.0,58.5,47.4,68.2,64.3,63.6
+tfidf,57.7,64.2,49.5,70.9,67.1,67.8
+xlmr,60.6,61.7,51.6,71.1,70.8,65.5

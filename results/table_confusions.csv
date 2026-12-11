@@ -1,0 +1,19 @@
+model,confusion,uci_test,rusa_target
+mbert,negative -> neutral,18.1,16.9
+mbert,negative -> positive,11.9,9.9
+mbert,neutral -> negative,19.8,25.3
+mbert,neutral -> positive,20.9,15.1
+mbert,positive -> negative,14.1,17.3
+mbert,positive -> neutral,15.1,15.5
+tfidf,negative -> neutral,19.3,18.9
+tfidf,negative -> positive,9.2,7.9
+tfidf,neutral -> negative,21.0,24.8
+tfidf,neutral -> positive,19.4,15.3
+tfidf,positive -> negative,13.3,14.7
+tfidf,positive -> neutral,17.8,18.4
+xlmr,negative -> neutral,19.5,18.1
+xlmr,negative -> positive,11.1,7.0
+xlmr,neutral -> negative,19.5,27.8
+xlmr,neutral -> positive,17.3,14.9
+xlmr,positive -> negative,12.9,15.4
+xlmr,positive -> neutral,19.6,16.7

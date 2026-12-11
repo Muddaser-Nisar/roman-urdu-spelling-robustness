@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Roman Urdu Sentiment Analysis under Spelling Variation and Dataset Shift"
+type: software
+authors:
+  - name: "AUTHOR 1 Muddaser Abbasi"
+  - name: "AUTHOR 2 Amna Tehreem"
+  - name: "AUTHOR 3 Ersa Amir"
+date-released: 2026-12-13
+license: MIT
+repository-code: "https://github.com/Muddaser-Nisar/roman-urdu-spelling-robustness"
+keywords:
+  - Roman Urdu
+  - sentiment analysis
+  - transformers
+  - spelling variation
+  - data augmentation
+  - cross-dataset generalisation
+references:
+  - type: dataset
+    title: "Roman Urdu Data Set"
+    authors:
+      - family-names: Sharf
+        given-names: Zareen
+    year: 2017
+    doi: 10.24432/C58325
+  - type: article
+    title: "Deep Sentiments in Roman Urdu Text using Recurrent Convolutional Neural Network Model"
+    authors:
+      - family-names: Mehmood
+        given-names: Faiza
+      - name: "et al."
+    year: 2020
+    journal: "Information Processing & Management"
+  - type: dataset
+    title: "RUWV-NSR: Roman Urdu Word Variations (Mendeley Data)"
+    doi: 10.17632/v5jfhsvtmd.5
