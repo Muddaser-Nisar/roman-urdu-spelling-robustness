@@ -3,9 +3,9 @@ message: "If you use this code, please cite it as below."
 title: "Roman Urdu Sentiment Analysis under Spelling Variation and Dataset Shift"
 type: software
 authors:
-  - name: "AUTHOR 1 Muddaser Abbasi"
-  - name: "AUTHOR 2 Amna Tehreem"
-  - name: "AUTHOR 3 Ersa Amir"
+  - name: "Muddaser Abbasi"
+  - name: "Amna Tehreem"
+  - name: "Ersa Amir"
 date-released: 2026-12-13
 license: MIT
 repository-code: "https://github.com/Muddaser-Nisar/roman-urdu-spelling-robustness"
